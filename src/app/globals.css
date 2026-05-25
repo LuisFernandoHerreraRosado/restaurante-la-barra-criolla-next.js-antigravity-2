@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FDFBF7;
+  --foreground: #1E1E24;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-outfit), sans-serif;
+  --font-serif: var(--font-playfair), serif;
+  
+  --color-primary: #C85A32;
+  --color-primary-hover: #B24E2A;
+  --color-secondary: #E6A13B;
+  --color-secondary-hover: #CE8F32;
+  --color-dark: #1E1E24;
+  --color-cream: #FDFBF7;
+  --color-forest: #4E6B46;
+  --color-forest-light: #F4F7F3;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+/* Custom styling utilities */
+.glass-nav {
+  background: rgba(30, 30, 38, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #C85A32 0%, #E6A13B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-gradient-restaurant {
+  background: linear-gradient(135deg, #C85A32 0%, #B24E2A 100%);
+}
+
